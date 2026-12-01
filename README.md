@@ -1,4 +1,4 @@
-"# sesi_senai_aula10_pizzaria_2026" 
+# Pizzaria - BCD
 
 -Este repositório contém a atividade pratica da **Aula 10 - Banco de Dados**, do curso técnico de **Desenvolvimento de Sistemas (SESI/SENAI)**.
 
